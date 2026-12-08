@@ -2,3 +2,4 @@
 UNIT = "mm"
 PCB_L = 25  # DATASHEET https://pip.raspberrypi.com/documents/RP-008151-DS-camera-module-3-product-brief.pdf
 PCB_W = 24  # DATASHEET https://pip.raspberrypi.com/documents/RP-008151-DS-camera-module-3-product-brief.pdf
+OVERALL_H = 11.5  # DATASHEET https://pip.raspberrypi.com/documents/RP-008151-DS-camera-module-3-product-brief.pdf
