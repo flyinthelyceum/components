@@ -2,3 +2,4 @@
 UNIT = "mm"
 PCB_L = 43.16  # DATASHEET https://docs.arduino.cc/resources/datasheets/ABX00027-datasheet.pdf
 PCB_W = 17.77  # DATASHEET https://docs.arduino.cc/resources/datasheets/ABX00027-datasheet.pdf
+HOLE_DIA = 1.65  # DATASHEET https://docs.arduino.cc/resources/datasheets/ABX00027-datasheet.pdf
