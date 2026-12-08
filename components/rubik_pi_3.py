@@ -5,3 +5,4 @@ PCB_W = 75  # DATASHEET https://thundercomm.s3.ap-northeast-1.amazonaws.com/uplo
 OVERALL_H = 25  # DATASHEET https://thundercomm.s3.ap-northeast-1.amazonaws.com/uploads/web/rubik-pi-3/20251009/RUBIK+Pi+3+Datasheet+V1.2.3.pdf
 HOLE_DIA = 2.7  # DATASHEET https://thundercomm.s3.ap-northeast-1.amazonaws.com/uploads/web/rubik-pi-3/20251009/RUBIK+Pi+3+Datasheet+V1.2.3.pdf
 HOLE_PITCH_X = 58  # DATASHEET https://thundercomm.s3.ap-northeast-1.amazonaws.com/uploads/web/rubik-pi-3/20251009/RUBIK+Pi+3+Datasheet+V1.2.3.pdf
+HOLE_PITCH_Y = 49  # DATASHEET https://thundercomm.s3.ap-northeast-1.amazonaws.com/uploads/web/rubik-pi-3/20251009/RUBIK+Pi+3+Datasheet+V1.2.3.pdf
