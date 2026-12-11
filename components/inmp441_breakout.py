@@ -5,7 +5,7 @@ Six pads in two rows of three, sound port at the disc centre (offset measured
 at zero), package on the far face. THICKNESS is PCB plus package.
 """
 UNIT = "mm"
-DIA = 14.10  # CALIPER 2026-09-14 JR
+DIA = 13.89  # CALIPER 2026-12-11 JR
 FLATS = 12.34  # CALIPER 2026-09-14 JR
 THICKNESS = 2.03  # CALIPER 2026-09-14 JR
 PORT_OFFSET = 0.0  # CALIPER 2026-09-14 JR
