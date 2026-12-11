@@ -5,7 +5,7 @@ variant is unverified and stays in the consumer as a placeholder.
 """
 UNIT = "mm"
 PCB_W = 27.56  # CALIPER 2026-12-11 JR
-PCB_H = 30.45  # CALIPER 2026-09-14 JR
+PCB_H = 27.8  # CALIPER 2026-12-11 JR
 THICKNESS = 4.17  # CALIPER 2026-09-14 JR
 ACTIVE_W = 23.114  # CALIPER 2026-09-15 JR
 ACTIVE_H = 11.684  # CALIPER 2026-09-15 JR
