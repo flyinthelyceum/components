@@ -1,7 +1,9 @@
-"""SSD1306 0.96in I2C OLED module, the 30 x 30 board (not the 27.3 square).
+"""SSD1306 0.96in I2C OLED module, the common ~27.6 mm square board.
 
-Measured 2026-09-14 (node-platform 2bbbd22). The active-area offset on this
-variant is unverified and stays in the consumer as a placeholder.
+Board and holes re-measured 2026-12-11 on every module in stock (all the same
+type). The 2026-09-14 30.05 x 30.45 reading was a mismeasure, not a second
+supplier. THICKNESS and ACTIVE_* are still the September readings and are owed a
+re-measure on this board before the aperture placement is trusted.
 """
 UNIT = "mm"
 PCB_W = 27.56  # CALIPER 2026-12-11 JR
