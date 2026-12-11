@@ -4,7 +4,7 @@ Measured 2026-09-14 (node-platform 2bbbd22). The active-area offset on this
 variant is unverified and stays in the consumer as a placeholder.
 """
 UNIT = "mm"
-PCB_W = 30.05  # CALIPER 2026-09-14 JR
+PCB_W = 27.56  # CALIPER 2026-12-11 JR
 PCB_H = 30.45  # CALIPER 2026-09-14 JR
 THICKNESS = 4.17  # CALIPER 2026-09-14 JR
 ACTIVE_W = 23.114  # CALIPER 2026-09-15 JR
