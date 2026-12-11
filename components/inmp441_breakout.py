@@ -1,4 +1,8 @@
-"""INMP441 I2S microphone breakout: a ROUND board with two flats.
+"""INMP441 I2S microphone breakout: a ROUND board with two small NOTCHES (not flats).
+
+FLATS is the distance across the two notch bottoms (12.15, 2026-12-11); the round
+edge is 13.72 to 13.89 with breakaway-tab stubs, and DIA is that maximum. A cup with
+flat walls at the notch distance cannot take it: only the notches are that narrow.
 
 Measured 2026-09-14 (node-platform 2bbbd22, after c1b987b found it round).
 Six pads in two rows of three, sound port at the disc centre (offset measured
