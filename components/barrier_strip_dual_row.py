@@ -6,3 +6,4 @@ H = 17.5  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.j
 L_4P = 55.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
 HOLES_4P = 44.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
 L_5P = 64.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
+HOLES_5P = 52.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
