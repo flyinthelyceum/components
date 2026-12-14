@@ -1,3 +1,4 @@
 """as7343_breakout: created by `components measure` on 2026-12-14. Add a description."""
 UNIT = "mm"
 PCB_L = 25.4  # DATASHEET https://github.com/adafruit/Adafruit-AS7343-14-Channel-Light-Color-Sensor-PCB/blob/ce4bb797425e/Adafruit%20AS7343%2014%20Channel%20Light%20Color%20Sensor%20Breakout.brd
+PCB_W = 17.78  # DATASHEET https://github.com/adafruit/Adafruit-AS7343-14-Channel-Light-Color-Sensor-PCB/blob/ce4bb797425e/Adafruit%20AS7343%2014%20Channel%20Light%20Color%20Sensor%20Breakout.brd
