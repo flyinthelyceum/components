@@ -18,3 +18,4 @@ USB_C_W = 9.14  # CALIPER 2026-10-05 JR
 USB_C_H = 3.18  # CALIPER 2026-10-05 JR
 USB_C_PROUD = 0.51  # CALIPER 2026-10-05 JR
 FIRST_PIN_FROM_END = 1.8  # CALIPER 2026-10-05 JR
+MODULE_L = 25.5  # DATASHEET https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf
