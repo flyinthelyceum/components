@@ -9,3 +9,4 @@ SENSOR_X_FROM_EDGE = 12.7  # DATASHEET https://github.com/adafruit/Adafruit-AS73
 SENSOR_Y_FROM_LED_EDGE = 8.601  # DATASHEET https://github.com/adafruit/Adafruit-AS7343-14-Channel-Light-Color-Sensor-PCB/blob/ce4bb797425e/Adafruit%20AS7343%2014%20Channel%20Light%20Color%20Sensor%20Breakout.brd
 QT_BODY_FROM_END = 4.7  # DATASHEET https://github.com/adafruit/Adafruit-AS7343-14-Channel-Light-Color-Sensor-PCB/blob/ce4bb797425e/Adafruit%20AS7343%2014%20Channel%20Light%20Color%20Sensor%20Breakout.brd
 QT_BODY_W = 6.1  # DATASHEET https://github.com/adafruit/Adafruit-AS7343-14-Channel-Light-Color-Sensor-PCB/blob/ce4bb797425e/Adafruit%20AS7343%2014%20Channel%20Light%20Color%20Sensor%20Breakout.brd
+QT_BODY_CENTRE_Y = 8.89  # DATASHEET https://github.com/adafruit/Adafruit-AS7343-14-Channel-Light-Color-Sensor-PCB/blob/ce4bb797425e/Adafruit%20AS7343%2014%20Channel%20Light%20Color%20Sensor%20Breakout.brd
