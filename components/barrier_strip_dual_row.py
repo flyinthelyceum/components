@@ -1,3 +1,4 @@
 """barrier_strip_dual_row: created by `components measure` on 2026-12-14. Add a description."""
 UNIT = "mm"
 PITCH = 8.86  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
+W = 22.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
