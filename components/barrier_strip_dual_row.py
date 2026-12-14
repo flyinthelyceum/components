@@ -8,3 +8,4 @@ HOLES_4P = 44.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL
 L_5P = 64.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
 HOLES_5P = 52.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
 L_6P = 72.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
+HOLES_6P = 62.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
