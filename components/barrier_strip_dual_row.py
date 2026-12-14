@@ -2,3 +2,4 @@
 UNIT = "mm"
 PITCH = 8.86  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
 W = 22.0  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
+H = 17.5  # DATASHEET https://m.media-amazon.com/images/I/61FsycWbBzS._SL1500_.jpg
