@@ -5,3 +5,4 @@ PCB_L = 20.701  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PC
 CORNER_R = 2.54  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
 NEOPIXEL_X = 13.348  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
 NEOPIXEL_Y = 6.401  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
+QT_CENTRE_X = 7.01  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
