@@ -14,3 +14,4 @@ sockets, and the seller's photo shows no voltage regulator, so feed it 3.3 V.
 """
 UNIT = "in"
 PCB_W = 0.61  # CALIPER 2026-12-18 JR
+PCB_L = 1.013  # CALIPER 2026-12-18 JR
