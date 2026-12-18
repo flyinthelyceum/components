@@ -1,3 +1,4 @@
 """lipoly_charger_bff: created by `components measure` on 2026-12-18. Add a description."""
 UNIT = "mm"
 PCB_W = 17.78  # DATASHEET https://github.com/adafruit/Adafruit-Charger-BFF-PCB/blob/2acd339ac575/Adafruit%20LIPoly%20Charger%20BFF%20rev%20C.brd
+PCB_L = 20.701  # DATASHEET https://github.com/adafruit/Adafruit-Charger-BFF-PCB/blob/2acd339ac575/Adafruit%20LIPoly%20Charger%20BFF%20rev%20C.brd
