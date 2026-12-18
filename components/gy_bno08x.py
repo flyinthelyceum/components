@@ -5,7 +5,7 @@ in inches, so the file stays in inches.
 
 One row of ten pads runs along one long edge: VCC, GND, SCL, SDA, ADO, CS, INT,
 RST, PS1, PS0. Two mounting holes sit at the corners of the opposite long edge
-(read from the seller's photo, not yet confirmed on the board in hand).
+(the seller's photo; Jared confirmed it on the board in hand, 2026-12-18).
 HOLE_EDGE_GAP is from each board edge to the NEAR EDGE of the hole, so a hole
 centre is HOLE_EDGE_GAP + HOLE_DIA / 2 in from each of its two edges.
 
