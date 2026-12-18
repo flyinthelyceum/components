@@ -1,0 +1,3 @@
+"""bno085_breakout: created by `components measure` on 2026-12-18. Add a description."""
+UNIT = "mm"
+PCB_L = 25.4  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
