@@ -2,3 +2,4 @@
 UNIT = "mm"
 CELL_L = 36  # DATASHEET https://www.adafruit.com/product/1578
 CELL_W = 29  # DATASHEET https://www.adafruit.com/product/1578
+CELL_T = 4.75  # DATASHEET https://www.adafruit.com/product/1578
