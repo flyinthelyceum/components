@@ -8,3 +8,4 @@ NEOPIXEL_Y = 6.401  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP204
 QT_CENTRE_X = 7.01  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
 USBC_CENTRE_X = 8.89  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
 USBC_CENTRE_Y = 17.92  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
+USBC_BODY_FRONT = 3.81  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
