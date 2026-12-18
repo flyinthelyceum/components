@@ -13,3 +13,4 @@ This is not the Adafruit board (bno085_breakout): narrower, bigger holes, no
 sockets, and the seller's photo shows no voltage regulator, so feed it 3.3 V.
 """
 UNIT = "in"
+PCB_W = 0.61  # CALIPER 2026-12-18 JR
