@@ -6,3 +6,4 @@ CORNER_R = 2.54  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blo
 HOLE_INSET = 2.54  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
 HOLE_DRILL = 2.5  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
 QT_CENTRE_Y = 11.43  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
+QT_CENTRE_FROM_END = 2.54  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
