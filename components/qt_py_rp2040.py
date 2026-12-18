@@ -1,3 +1,4 @@
 """qt_py_rp2040: created by `components measure` on 2026-12-18. Add a description."""
 UNIT = "mm"
 PCB_W = 17.78  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
+PCB_L = 20.701  # DATASHEET https://github.com/adafruit/Adafruit-QT-Py-RP2040-PCB/blob/5b6ebd1661fd/Adafruit%20QT%20Py%20RP2040.brd
