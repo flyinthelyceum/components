@@ -7,3 +7,4 @@ JST_CENTRE_Y = 15.494  # DATASHEET https://github.com/adafruit/Adafruit-Charger-
 JST_BODY_FRONT = 4.651  # DATASHEET https://github.com/adafruit/Adafruit-Charger-BFF-PCB/blob/2acd339ac575/Adafruit%20LIPoly%20Charger%20BFF%20rev%20C.brd
 JST_BODY_BACK = 2.849  # DATASHEET https://github.com/adafruit/Adafruit-Charger-BFF-PCB/blob/2acd339ac575/Adafruit%20LIPoly%20Charger%20BFF%20rev%20C.brd
 JST_BODY_W = 8.0  # DATASHEET https://github.com/adafruit/Adafruit-Charger-BFF-PCB/blob/2acd339ac575/Adafruit%20LIPoly%20Charger%20BFF%20rev%20C.brd
+JST_H = 5.5  # DATASHEET https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
