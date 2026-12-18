@@ -3,3 +3,4 @@ UNIT = "mm"
 PCB_L = 25.4  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
 PCB_W = 22.86  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
 CORNER_R = 2.54  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
+HOLE_INSET = 2.54  # DATASHEET https://github.com/adafruit/Adafruit-BNO08x-PCB/blob/be9dc9984bb1/Adafruit_BNO08x.brd
